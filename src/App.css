@@ -1,3 +1,6 @@
-.camara{
-    transform: rotate(90deg);
+div {
+  justify-items: center;
+}
+h1 {
+  color: aliceblue;
 }
